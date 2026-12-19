@@ -388,9 +388,9 @@ moves. See [docs/HARDWARE.md](docs/HARDWARE.md#bring-up-state).
 
 | | | |
 |---|---|---|
-| **Swayam Panda** | captain | electronics & firmware — controller, sensors, interlock logic, integration |
-| **Arnab Ranjan Sikdar** | | mechanical & CAD — chamber, shuttle and hatch mechanism, fabrication |
-| **Atharv Somani** | | AI & app — classifier, fill dashboard, data collection |
+| **Arnab Ranjan Sikdar** | team lead | designed Binary Bin end to end and drew the architecture (`binary_bin_cutaway.svg`); camera firmware; both dashboards (sections 5 and 6); wrote the build instructions in this README |
+| **Atharv Somani** | | the idea for a self-sorting bin; mechanical build (chamber, shuttle, hatch) with Swayam; classifier and data collection |
+| **Swayam Panda** | | motor control code, driven from the laptop (`shuttle_bench`); mechanical build with Atharv |
 
 ## References
 
